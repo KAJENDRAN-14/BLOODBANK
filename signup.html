@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Bank Sign Up</title>
+</head>
+<body>
+
+    <h2>Blood Bank Donor Sign Up</h2>
+
+    <form action="SignupServlet" method="post">
+
+        Donor Name:
+        <input type="text" name="donorName" required>
+        <br><br>
+
+        Username:
+        <input type="text" name="username" required>
+        <br><br>
+
+        Password:
+        <input type="password" name="password" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        Blood Group:
+        <select name="bloodGroup" required>
+            <option value="">Select</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+        <br><br>
+
+        Phone:
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <input type="submit" value="Sign Up">
+
+    </form>
+
+    <a href="login.html">Login</a>
+
+</body>
+</html>
